@@ -1,0 +1,4 @@
+[submodule "react-frontend"]
+	path = react-frontend
+	url = https://github.com/randellesadiwa83-netizen/RANDELLE-SADIWA-COMMIT.git
+	branch = feature/post-page

@@ -3,6 +3,7 @@
     "private": true,
     "type": "module",
     "scripts": {
+        "start": "npm --prefix react-frontend start",
         "build": "vite build",
         "dev": "vite"
     },
